@@ -364,6 +364,7 @@ func sanitizeSecretKey(sk string) (string, error) {
 	}
 	if skl < 32 {
 		sk += strings.Repeat("1", 32-skl)
+		skl = 32
 	}
 	if skl == 32 {
 		return sk, nil
